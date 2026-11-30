@@ -1,0 +1,28 @@
+# Secrets: credentials never enter the repo (use environment variables)
+credentials/
+.env
+.env.*
+*.token
+
+# Data: account IDs, spend and exports stay on your machine
+data/
+*.parquet
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
