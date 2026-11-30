@@ -16,6 +16,7 @@ ads-meta = { workspace = true }
 
 [dependency-groups]
 dev = [
+    "ipykernel>=6.29",     # run notebooks on the workspace .venv
     "pytest>=8",
     "ruff>=0.6",
 ]
