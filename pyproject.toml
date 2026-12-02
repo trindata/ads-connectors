@@ -3,7 +3,7 @@ name = "ads-connectors"
 version = "0.0.0"
 description = "Extraction connectors for ad platforms (Meta Ads, Google Ads), one package each."
 requires-python = ">=3.11"
-dependencies = ["ads-meta"]
+dependencies = ["ads-meta", "ads-google"]
 
 [tool.uv]
 package = false            # the root is a workspace, not an installable package
@@ -13,6 +13,7 @@ members = ["packages/*"]
 
 [tool.uv.sources]
 ads-meta = { workspace = true }
+ads-google = { workspace = true }
 
 [dependency-groups]
 dev = [

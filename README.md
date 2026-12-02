@@ -8,7 +8,7 @@ own layers.
 | Package | Platform | Status |
 | --- | --- | --- |
 | [`ads-meta`](packages/ads-meta) | Meta Ads (Graph API v27.0) | Validated against Ads Manager |
-| `ads-google` | Google Ads | Planned |
+| [`ads-google`](packages/ads-google) | Google Ads (API v26, GAQL) | Unit-tested; live validation pending |
 
 ## Layout
 
