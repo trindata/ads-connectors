@@ -1,7 +1,7 @@
 [project]
-name = "ads-connectors"
+name = "trindata-connectors"
 version = "0.0.0"
-description = "Extraction connectors for ad platforms (Meta Ads, Google Ads), one package each."
+description = "Toolkit of installable connectors for data pipelines: sources that extract, sinks that load. One package each."
 requires-python = ">=3.11"
 dependencies = ["ads-meta", "ads-google"]
 
