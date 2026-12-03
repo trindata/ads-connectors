@@ -20,7 +20,7 @@ own layers.
 | --- | --- | --- | --- |
 | [`ads-meta`](packages/ads-meta) | Source | Meta Ads (Graph API v27.0) | Validated against Ads Manager |
 | [`ads-google`](packages/ads-google) | Source | Google Ads (API v26, GAQL) | Validated against the live API |
-| `bq-loader` | Sink | BigQuery | Planned, not started |
+| [`bq-loader`](packages/bq-loader) | Sink | BigQuery | Unit-tested; live validation pending |
 
 ## Naming
 
@@ -40,6 +40,10 @@ packages/
     src/ads_google/
     tests/
     scripts/
+  bq-loader/
+    src/bq_loader/
+    tests/
+    scripts/
 ```
 
 Each package has its own `pyproject.toml` and dependencies.
@@ -51,6 +55,7 @@ Install from Git, pointing at the package's subdirectory:
 ```bash
 uv add "ads-meta @ git+https://github.com/trindata/trindata-connectors@v0.1.0#subdirectory=packages/ads-meta"
 uv add "ads-google @ git+https://github.com/trindata/trindata-connectors@v0.1.0#subdirectory=packages/ads-google"
+uv add "bq-loader @ git+https://github.com/trindata/trindata-connectors@v0.1.0#subdirectory=packages/bq-loader"
 ```
 
 Install only the packages the pipeline uses; each one brings only its own SDK.
