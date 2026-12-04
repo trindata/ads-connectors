@@ -3,7 +3,7 @@ name = "trindata-connectors"
 version = "0.0.0"
 description = "Toolkit of installable connectors for data pipelines: sources that extract, sinks that load. One package each."
 requires-python = ">=3.11"
-dependencies = ["ads-meta", "ads-google", "bq-loader"]
+dependencies = ["ads-meta", "ads-google", "bq-loader", "crm-hubspot"]
 
 [tool.uv]
 package = false            # the root is a workspace, not an installable package
@@ -15,6 +15,7 @@ members = ["packages/*"]
 ads-meta = { workspace = true }
 ads-google = { workspace = true }
 bq-loader = { workspace = true }
+crm-hubspot = { workspace = true }
 
 [dependency-groups]
 dev = [
